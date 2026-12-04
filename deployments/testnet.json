@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "route": {
+    "originChainId": 84532,
+    "reactiveChainId": 5318007,
+    "destinationChainId": 1301
+  },
+  "deployments": {
+    "DemoPositionController": {
+      "chainId": 84532,
+      "address": "0xc127310808c4af4298a186776538759c69dce4de",
+      "constructorArguments": [
+        "12000"
+      ],
+      "deploymentTransactionHash": "0xf28d6a427e4e9652273d1c7d3c9fc481e65e6cccf98579c1025d7fb487bb811d"
+    },
+    "ReactiveGuard": {
+      "chainId": 5318007,
+      "address": "0xc127310808c4af4298a186776538759c69dce4de",
+      "constructorArguments": [
+        "84532",
+        "0xC127310808c4Af4298A186776538759C69dce4dE",
+        "1301",
+        "12000",
+        "300000"
+      ],
+      "deploymentTransactionHash": "0x6e9e7118f5abedc637d5bf77bb140f48819afd7b2fc7ea913ddb64bdc70cb6bb"
+    },
+    "ProtectionVault": {
+      "chainId": 1301,
+      "address": "0xc127310808c4af4298a186776538759c69dce4de",
+      "constructorArguments": [
+        "0x775c9B990ADe401060B78D0e98684eEf8d2466C1",
+        "0xC127310808c4Af4298A186776538759C69dce4dE",
+        "12000"
+      ],
+      "deploymentTransactionHash": "0x2d78f219db71412548fa3953e4bac1d36c73577f4f5c8997131070918eb03654"
+    }
+  },
+  "deploymentHistory": {
+    "DemoPositionController": [],
+    "ReactiveGuard": [],
+    "ProtectionVault": []
+  },
+  "configuration": null,
+  "configurationHistory": [],
+  "lastUpdatedUtc": "2026-12-03T17:41:18.914589+00:00"
+}

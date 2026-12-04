@@ -1,0 +1,29 @@
+# Foundry build output
+/out/
+/cache/
+/broadcast/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# JavaScript dependencies and build output
+node_modules/
+dist/
+
+# Private keys and credentials
+*.pem
+*.key
+*.keystore
+*.p12
+*.pfx
+*.seed
+
+# Secret directories
+keystore/
+secrets/
+
+# Python generated files
+__pycache__/
+*.py[cod]
