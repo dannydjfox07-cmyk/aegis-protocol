@@ -106,3 +106,9 @@ The Foundry suite uses mocks and a single local EVM. It does not prove live cros
 Foundry writes broadcast records under broadcast/<script>/<chain-id>/run-latest.json only when broadcasting. The manifest updater reads only those records and whitelists addresses, chain IDs, constructor arguments, and transaction hashes; it does not copy raw transactions or signing data. It keeps the latest address in deployments and appends superseded deployment/configuration records to history. Re-running the updater for the same transaction is idempotent.
 
 Never use a mainnet-funded account for this testnet flow. Deployment, faucet funding, reserve funding, configuration, and source trigger calls are transactions and are not performed by the read-only preflight commands.
+
+## Read-only dashboard
+
+The React + TypeScript dashboard in `frontend/` monitors the deployed Base Sepolia → Reactive Lasna → Unichain Sepolia route using Viem public clients. It reads contract configuration, reserves, debt, the Lasna subscription filter, position state, and recent risk/callback events. It does not connect a wallet or submit transactions.
+
+From `frontend/`, run `npm install`, then `npm run dev` to start the local dashboard. `npm run build` performs the TypeScript check and creates the production bundle in `frontend/dist/`. The chain endpoints and deployed addresses are public testnet configuration in `frontend/src/config.ts`.

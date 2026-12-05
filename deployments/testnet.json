@@ -42,7 +42,14 @@
     "ReactiveGuard": [],
     "ProtectionVault": []
   },
-  "configuration": null,
+  "configuration": {
+    "chainId": 5318007,
+    "guardAddress": "0xc127310808c4af4298a186776538759c69dce4de",
+    "arguments": [
+      "0xC127310808c4Af4298A186776538759C69dce4dE"
+    ],
+    "transactionHash": "0xef4a2924fa3fd5307458eb67c0ad8c9fccc05ccbc1f981f1713f3c54b9607937"
+  },
   "configurationHistory": [],
-  "lastUpdatedUtc": "2026-12-03T17:41:18.914589+00:00"
+  "lastUpdatedUtc": "2026-12-04T16:09:38.732273+00:00"
 }
